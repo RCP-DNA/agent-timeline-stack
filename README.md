@@ -1,6 +1,6 @@
 # agent-timeline-stack
 
-> **Status: v0.1 overview only.** This repository is a documentation-only overview. The common-package hub and the IDE panel are private / not yet published.
+> **Status: v0.1 overview only.** This repository is a documentation-only overview. The common-package hub is private / not yet published. The IDE panel is now public: [session-summary-display](https://github.com/RCP-DNA/session-summary-display).
 
 A personal **"system of systems"** for running many AI coding agents (Cursor, Grok Build, Claude Code, Codex, and others) across many repositories, while keeping a reliable, timestamped history of what was done, when, and by which agent.
 
@@ -66,7 +66,7 @@ ASCII fallback:
 1. **Common package distribution** — A private hub repository ("my-first-repo") keeps a `package/` folder that is the single source of truth for the shared `.cursor/rules`, docs, scripts and templates. New projects are initialized from it, and existing projects receive non-destructive overlay updates, so every dev repository follows the same rules.
 2. **`timeline.md` per-project logging rules** — Each project keeps `docs/project/timeline.md`. The shared dev-log rule asks agents to record substantive changes, important decisions, verification results, deploys, incidents and handoffs as timestamped entries, including what was requested, what was done, the result, which agent did it, and references to the original agent thread or answer when available.
 3. **[DevTime MCP server](https://github.com/RCP-DNA/devtime)** — A local MCP server that gives agents the real current date/time, records predicted vs. actual task durations, appends timestamped entries to the project timeline (`timeline_append`), and checks that an agent actually displayed the timestamp it fetched.
-4. **Per-project IDE panel** — A small Cursor / VS Code extension (VS Code API, v0.1) distributed with the common package. When a project is opened in the editor, it shows that project's session summary — the last 5 timeline entries — in an editor tab, and regenerates and reloads it whenever the project's `timeline.md` changes. *Not yet public.*
+4. **Per-project IDE panel** — A small Cursor / VS Code extension (VS Code API, v0.1) distributed with the common package. When a project is opened in the editor, it shows that project's session summary — the last 5 timeline entries — in an editor tab, and regenerates and reloads it whenever the project's `timeline.md` changes. Now public: [session-summary-display](https://github.com/RCP-DNA/session-summary-display) (v0.1.1).
 5. **[All Projects web dashboard](https://github.com/RCP-DNA/all-projects-dashboard)** — A local web dashboard that patrols the registered projects, reads each project's timeline, and shows the latest entries across all projects in one view, with a "stale" view for projects with no recent updates and links from entries back to the original agent answers.
 
 ## How the layers connect
@@ -99,7 +99,7 @@ shared rules (1)
 
 The architecture and design of this system of systems are Kady's (RCP-DNA's) original work.
 
-**Status: v0.1 — overview only.** The common-package hub repository and the per-project IDE panel are private and not yet published.
+**Status: v0.1 — overview only.** The common-package hub repository is private and not yet published. The per-project IDE panel is now public: [session-summary-display](https://github.com/RCP-DNA/session-summary-display) (v0.1.1).
 
 ## License
 
