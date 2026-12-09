@@ -1,4 +1,4 @@
-# System of Systems
+# agent-timeline-stack
 
 > **Status: v0.1 overview only.** This repository is a documentation-only overview. The common-package hub and the IDE panel are private / not yet published.
 
